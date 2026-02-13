@@ -1,0 +1,107 @@
+header: #FAFAFA
+ 
+fuente body:
+body, table, td, th, label, textarea, input, button, select {
+  font-family: 'Titillium Web', sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: #282828;
+}
+ 
+bg body
+#FAFBFC
+
+OLD
+/* body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #333;
+    background-color: #ffffcc;
+    height: 100%;
+
+    background-size: 100% 100%;
+    /* background: #ccffff; */
+    background: -webkit-linear-gradient(to bottom, #a7a9aa, #fafbfb);
+    /* Chrome 10-25, Safari 5.1-6  */
+    background: linear-gradient(to bottom, #a7a9aa, #fafbfb);
+    /*W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+*/
+} 
+*/
+
+### Authentication
+### Cars
+### Booking
+### Locations
+### Payment Modes
+
+/*--------------------------------------------------------------------------------------------------------------*/
+### Authentication
+
+| Method | Endpoint                 | Description                           |
+|--------|------------------------- |---------------------------------------|
+| POST   | /auth/login              | User authentication                   |
+
+### Cars
+
+| Method | Endpoint                 | Description                           |
+|--------|------------------------- |---------------------------------------|
+| GET    | /api/cars/players        | List all cars players                 |
+| GET    | /api/cars/stores         | List all cars stores cars by playerId |
+| GET    | /api/cars/groups         | List all cars groups                  |
+| GET    | /api/cars                | Get cars availability                 |
+| POST   | /api/cars                | Get car details                       |
+
+### Booking
+
+| Method | Endpoint                              | Description                           |
+|--------|-------------------------------------- |---------------------------------------|
+| POST   | /api/cars/booking/commit              | Book and commit a car                  |
+| GET    | /api/cars/booking/{bookingId}         | Search for a specific booking         |
+| DELETE | /api/cars/booking/{bookingId}         | Cancel a booking                      |
+| POST   | /api/cars/booking/{bookingId}/commit  | Commit payment mode for a booking          |
+
+### Locations
+
+| Method | Endpoint                 | Description                           |
+|--------|------------------------- |---------------------------------------|
+| GET    | /api/locations           | List all locations                    |
+
+### Payment Modes
+
+| Method | Endpoint                 | Description                           |
+|--------|------------------------- |---------------------------------------|
+| POST   | /api/payment-modes       | Get available payment modes           |
+
+/*--------------------------------------------------------------------------------------------------------------*/
+Array
+(
+    [0] => Array
+        (
+            [user_id] => 2
+            [firstname] => Pancho
+            [lastname] => NA
+            [user_name] => Pancho
+            [user_password_hash] => $2y$10$Fr8.0X4ocZ2Eq7J12SV5tO52./bXYNttNKvO0N.wbCNxG.z91qurW
+            [user_email] => fnunezbv@outlook.es
+            [date_added] => 2023-09-30 01:42:09
+            [status] => 2
+        )
+
+    [1] => Array
+        (
+            [user_id] => 1
+            [firstname] => Francisco Antonio
+            [lastname] => Núñez Amarilla
+            [user_name] => admin
+            [user_password_hash] => $2y$10$/lL9U5bD4aAtHSDWWVp26uJkp0ZVeA9VO1cd69KWU9UEAXKx0jb.a
+            [user_email] => fnunezbv@gmail.com
+            [date_added] => 2016-05-21 15:06:00
+            [status] => 1
+        )
+
+)
+
+
+
+
